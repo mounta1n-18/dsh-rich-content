@@ -1,0 +1,3 @@
+- insert:
+    - id: rich-content
+      name: '@local/dsh-rich-content'
