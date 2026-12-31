@@ -4,7 +4,7 @@
 
 ## 前置
 
-- 已安装并可运行的 DeepSeek Harness（本版本验证于 0.4.1-alpha.1，兼容范围见 `package.json` 的 `engines.dsh`）。
+- 已安装并可运行的 DeepSeek Harness（本版本 Host 已在官方 `latest` 发布 `0.4.0-rc.2` 与开发版 `0.4.1-alpha.1` 实跑验证，支持范围见 `package.json` 的 `engines.dsh`）。
 - 本插件目录放在任意**独立且不会被清空**的位置（不要放在 DSH 安装目录或会话临时目录）。
 - GitHub 仓库：<https://github.com/mounta1n-18/dsh-rich-content>。
 
@@ -42,7 +42,7 @@
 2. 健康路由：启动 DSH 后，在已登录的浏览器会话访问 `http://127.0.0.1:<DSH端口>/dsh-rich-content/health`，应返回：
 
    ```json
-   {"ok":true,"name":"@local/dsh-rich-content","version":"0.2.3","tool":"web_image_search","fences":["pills","ptable","otable","hero","callout","knowledge","svg","img","gallery"]}
+   {"ok":true,"name":"@local/dsh-rich-content","version":"0.2.4","tool":"web_image_search","fences":["pills","ptable","otable","hero","callout","knowledge","svg","img","gallery"]}
    ```
 
    该路由受 DSH 登录鉴权保护，未登录的裸请求返回 401 属正常。

@@ -12,7 +12,7 @@ DeepSeek Harness 的富内容呈现插件：正文优先用原生 Markdown 的�
 
 ## 安装
 
-见 [INSTALL.md](INSTALL.md)。当前版本 0.2.3，兼容范围见 `package.json` 的 `engines.dsh`；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
+见 [INSTALL.md](INSTALL.md)。当前版本 0.2.4，Host 已在官方 `latest` 发布 `0.4.0-rc.2` 与开发版 `0.4.1-alpha.1` 实跑验证（支持范围见 `package.json` 的 `engines.dsh`）；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
 
 ## 围栏语法（给模型）
 
