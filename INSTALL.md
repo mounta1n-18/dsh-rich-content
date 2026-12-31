@@ -42,7 +42,7 @@
 2. 健康路由：启动 DSH 后，在已登录的浏览器会话访问 `http://127.0.0.1:<DSH端口>/dsh-rich-content/health`，应返回：
 
    ```json
-   {"ok":true,"name":"@local/dsh-rich-content","version":"0.2.1","tool":"web_image_search","fences":["pills","ptable","otable","hero","callout","knowledge","svg","img","gallery"]}
+   {"ok":true,"name":"@local/dsh-rich-content","version":"0.2.2","tool":"web_image_search","fences":["pills","ptable","otable","hero","callout","knowledge","svg","img","gallery"]}
    ```
 
    该路由受 DSH 登录鉴权保护，未登录的裸请求返回 401 属正常。

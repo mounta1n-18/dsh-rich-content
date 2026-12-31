@@ -12,7 +12,7 @@ DeepSeek Harness 的富内容呈现插件：正文优先用原生 Markdown 的�
 
 ## 安装
 
-见 [INSTALL.md](INSTALL.md)。当前版本 0.2.1，兼容范围见 `package.json` 的 `engines.dsh`；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
+见 [INSTALL.md](INSTALL.md)。当前版本 0.2.2，兼容范围见 `package.json` 的 `engines.dsh`；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
 
 ## 围栏语法（给模型）
 
@@ -98,3 +98,7 @@ $env:ELECTRON_RUN_AS_NODE='1'
 - Bing 图片页结构可能变化，解析失败时自动回退 Wikimedia；若两者都不可达，工具报“图片搜索没有结果”。
 - 图片能否加载取决于来源站点的防盗链/网络；失败时界面显示失败态与原图链接。
 - `svg` 仅做基础安全清理，仍建议只贴自己生成的 SVG。
+
+## 许可
+
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（SPDX：`LicenseRef-MITNC-1.1`）。它是源码可用许可，不是 OSI 开源许可；`NC` 指 No Capture，并非禁止商业使用。完整条款与免责声明以 [LICENSE](LICENSE) 为准，许可原文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
