@@ -12,7 +12,7 @@ DeepSeek Harness 的富内容呈现插件：正文优先用原生 Markdown 的�
 
 ## 安装
 
-见 [INSTALL.md](INSTALL.md)。当前版本 0.2.2，兼容范围见 `package.json` 的 `engines.dsh`；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
+见 [INSTALL.md](INSTALL.md)。当前版本 0.2.3，兼容范围见 `package.json` 的 `engines.dsh`；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
 
 ## 围栏语法（给模型）
 
@@ -101,4 +101,4 @@ $env:ELECTRON_RUN_AS_NODE='1'
 
 ## 许可
 
-本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（SPDX：`LicenseRef-MITNC-1.1`）。它是源码可用许可，不是 OSI 开源许可；`NC` 指 No Capture，并非禁止商业使用。完整条款与免责声明以 [LICENSE](LICENSE) 为准，许可原文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）。它授予除排除方以外的主体 MIT 式使用、修改、再分发和商业使用权利；排除方为 Anthropic, PBC 及其关联方、代表其行事的人员，以及 Claude、Claude Code、ClaudeBot 等由其拥有、运营或控制的产品、服务和自动化系统。该协议属于源码可用许可，不是 OSI 开源许可。完整条款与免责声明以 [LICENSE](LICENSE) 为准；许可原文固定在 [the-shop/mitnc v1.0](https://github.com/the-shop/mitnc/tree/v1.0)（上游后续版本已更名改稿）。
