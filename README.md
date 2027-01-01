@@ -1,5 +1,7 @@
 # dsh-rich-content
 
+> **已合并声明（v0.3.0）**：本插件已并入统一单包 **[dsh-teaching-preset](https://github.com/mounta1n-18/dsh-teaching-preset)**，新版本及后续开发在 `packages/rich-content/` 二级目录进行，作为同一根插件的一部分随包安装，并对所有 DSH 预设生效（不再只限于学习模式）。本仓库不再独立发布新版本，保留作历史与迁移参考。
+
 DeepSeek Harness 的富内容呈现插件：正文优先用原生 Markdown 的六档强调与无框表格自然融入回答，彩色药丸只做小注释；需要时再用知识卡片、自绘 SVG、提示块和配图，并提供联网图片搜索工具 `web_image_search`。
 
 - 仓库：<https://github.com/mounta1n-18/dsh-rich-content>；搭配的教学插件：<https://github.com/mounta1n-18/dsh-teaching-preset>。
