@@ -12,7 +12,7 @@ DeepSeek Harness 的富内容呈现插件：正文优先用原生 Markdown 的�
 
 ## 安装
 
-见 [INSTALL.md](INSTALL.md)。当前版本 0.2.4，Host 已在官方 `latest` 发布 `0.4.0-rc.2` 与开发版 `0.4.1-alpha.1` 实跑验证（支持范围见 `package.json` 的 `engines.dsh`）；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
+见 [INSTALL.md](INSTALL.md)。当前版本 0.2.5，Host 已在官方 `latest` 发布 `0.4.0-rc.2` 与开发版 `0.4.1-alpha.1` 实跑验证（支持范围见 `package.json` 的 `engines.dsh`）；DSH 插件管理中安装本地 bundle 后启用并刷新页面，`GET /dsh-rich-content/health` 返回 `{"ok":true,...}` 即 Host 半边就绪。
 
 ## 围栏语法（给模型）
 
@@ -69,6 +69,7 @@ DeepSeek Harness 的富内容呈现插件：正文优先用原生 Markdown 的�
 要点：
 
 - `pills` 只做小注释（约 0.68em、紧凑内边距，缩到角标大小，明显小于正文），可写多行 `[颜色] 文本` 或 JSON 数组；`ptable`/`otable` 只是旧版兼容入口，均渲染为融入正文的无框淡线表格，不再把单元格变成药丸，格内 `{text, tone}` 仅取文本。
+- 暗色主题下彩色药丸与知识卡片使用不透明同色系深底 + 浅色文字（对比度均 ≥ 7:1），不会因透明色叠在深色宿主上而发黑；亮色主题保持不透明浅底 + 深字。
 - `hero` 用于开场结论（大标题 + 重点药丸），`callout` 用于提醒/易错点/直觉解释，`knowledge` 用于多彩知识卡片（也兼容纯 Markdown 标题+正文的简写）。
 - `svg` 画在固定的浅色画布上：请用深色线条与文字、明确色块，`viewBox` 必填；`script`、`foreignObject`、`style`、事件属性会被移除。
 - `img` / `gallery` 只接受 `http(s)` 图片地址；图片可点开原图，失败时提供原图链接。`web_image_search` 返回的 `url` 可直接贴入。
